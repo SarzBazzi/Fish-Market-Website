@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish Market</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>FISH MARKET</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#customer">Sellers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero fade-in">
+            <div class="hero-content">
+                <h2>Welcome to Kado Fish Market</h2>
+                <p>Fresh catches, empowering lives, and building a better future together.</p>
+                <a href="#about" class="btn">Learn More</a>
+            </div>
+        </section>
+
+        <section id="about" class="content-section reveal">
+            <h2>About Us</h2>
+            <p>We are a dedicated group of individuals working towards positive change in our community. We connect buyers directly with local fish vendors, ensuring fresh quality produce while supporting local businesses and youth empowerment initiatives.</p>
+        </section>
+
+        <section id="media" class="content-section bg-light reveal">
+            <h2>Market Gallery</h2>
+            <p class="section-subtitle">A glimpse into our daily fresh catches.</p>
+            <div class="slider-container">
+                <div class="slide active">
+                    <img src="pictures/Fish-sellers-at-Kado-market-in-Abuja.jpg" alt="Market view">
+                </div>
+                <div class="slide">
+                    <img src="pictures/OIP (3).webp" alt="Fresh sardines">
+                </div>
+                <div class="slide">
+                    <img src="pictures/OIP.webp" alt="Fresh catfish">
+                </div>
+            </div>
+        </section>
+
+        <section id="customer" class="content-section reveal">
+            <h2>Meet Our Sellers</h2>
+            <p class="section-subtitle">Connect directly with trusted vendors in the market.</p>
+            <div class="sellers-grid">
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <img src="pictures/Kado-Fish-Market-Abuja-4.jpg" alt="Seller 1">
+                    </div>
+                    <h3>Madam Grace</h3>
+                    <p class="specialty">Specialty: Assorted Dry & Smoked Fish</p>
+                    <button class="btn-small">Contact Vendor</button>
+                </div>
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <img src="pictures/OIP (1).webp" alt="Seller 2">
+                    </div>
+                    <h3>Oga John</h3>
+                    <p class="specialty">Specialty: Giant Nile Perch & Fresh Catch</p>
+                    <button class="btn-small">Contact Vendor</button>
+                </div>
+                <div class="seller-card">
+                    <div class="seller-image">
+                        <img src="pictures/OIP (2).webp" alt="Seller 3">
+                    </div>
+                    <h3>Hajiya Fatima</h3>
+                    <p class="specialty">Specialty: Wholesale Smoked Catfish</p>
+                    <button class="btn-small">Contact Vendor</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section bg-light reveal">
+            <h2>Contact Us</h2>
+            <form id="contact-form" class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="How can we help you?" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kado Fish Market Community. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
